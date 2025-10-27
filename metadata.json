@@ -1,0 +1,5 @@
+{
+  "name": "PDF FAQ Chatbot",
+  "description": "Upload a PDF document to create a knowledgeable chatbot that can answer your questions based on the document's content. Powered by Gemini.",
+  "requestFramePermissions": []
+}
